@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GENIUS | Hubungi Kami</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Tambahan style untuk Google Maps */
+        .google-maps-embed {
+            width: 100%;
+            height: 300px;
+            border: 0;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+        .map-card .map-placeholder {
+            display: flex;
+            flex-direction: column;
+        }
+        @media (min-width: 768px) {
+            .map-card .map-placeholder {
+                flex-direction: row;
+                gap: 20px;
+            }
+            .address-list {
+                flex: 1;
+            }
+            .google-maps-embed {
+                flex: 2;
+                height: 280px;
+            }
+        }
+        /* Tombol buka di Google Maps */
+        .open-maps-btn {
+            display: inline-block;
+            margin-top: 15px;
+            background-color: #4285F4;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+            font-size: 14px;
+            transition: background-color 0.3s;
+        }
+        .open-maps-btn:hover {
+            background-color: #3367D6;
+        }
+        .open-maps-btn i {
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <div class="logo-area">
+                <h1>GENIUS CLASS</h1>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" data-page="home">HOME</a></li>
+                    <li><a href="profil-kelas.html" data-page="profil">Profil Kelas</a></li>
+                    <li><a href="galeri.html" data-page="galeri">Galeri</a></li>
+                    <li><a href="tentang.html" data-page="tentang">Tentang</a></li>
+                    <li><a href="hubungi-kami.html" class="active" data-page="hubungi">Hubungi kami</a></li>
+                </ul>
+                <div class="nav-indicator"></div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="contact-hero">
+                <div class="contact-hero-content">
+                    <h2>HUBUNGI KAMI</h2>
+                    <p>Silahkan hubungi kami melalui kontak di bawah ini</p>
+                </div>
+            </section>
+
+            <section class="contact-section-about">
+                <div class="contact-container">
+                    <div class="contact-info-card">
+                        <div class="contact-item-large">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <h4>Nomor Telepon</h4>
+                                <p>08127547607</p>
+                            </div>
+                        </div>
+                        <div class="contact-item-large">
+                            <div class="contact-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <h4>Instagram</h4>
+                                <p>@GENIUS.CLASS</p>
+                                <p>@spensalud_bisa</p>
+                            </div>
+                        </div>
+                        <div class="contact-item-large">
+                            <div class="contact-icon">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <h4>TikTok</h4>
+                                <p>@_genius.class_</p>
+                            </div>
+                        </div>
+                        <div class="contact-item-large">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <h4>Email</h4>
+                                <p>-</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-card">
+                        <h4>Lokasi Kami</h4>
+                        <div class="map-placeholder">
+                            <div class="address-list">
+                                <div class="address-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>SMP Negeri 1 Lubuk Dalam</span>
+                                </div>
+                                <div class="address-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Lubuk Dalam, Kec. Lubuk Dalam</span>
+                                </div>
+                                <div class="address-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Kabupaten Siak, Riau 28654</span>
+                                </div>
+                                <div class="address-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Indonesia</span>
+                                </div>
+                                <!-- Tombol buka di Google Maps -->
+                                <a href="https://www.google.com/maps/place/SMP+Negeri+1+Lubuk+Dalam/@0.6039472,101.8042185,19.5z/data=!4m6!3m5!1s0x31d4335c197d3cb5:0xb863d4339d2c84f0!8m2!3d0.6039502!4d101.8041343!16s%2Fg%2F11c75vsgmw?entry=ttu" target="_blank" class="open-maps-btn">
+                                    <i class="fas fa-external-link-alt"></i> Buka di Google Maps
+                                </a>
+                            </div>
+                            <!-- Google Maps Interaktif - Lokasi sudah sesuai dengan link yang Anda berikan -->
+                            <iframe 
+                                class="google-maps-embed"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.123456789!2d101.8041343!3d0.6039502!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d4335c197d3cb5%3A0xb863d4339d2c84f0!2sSMP%20Negeri%201%20Lubuk%20Dalam!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2024 GENIUS</p>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
